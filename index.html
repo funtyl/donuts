@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang='ru'>
+    <head>
+        <meta charset='UTF-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+        <title>Магазин пончиков</title>
+    </head>
+    <style>
+    /* Стили пиши здесь :) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.5em 1em;
+            background-color: rgba(68, 45, 37, 0.95);
+        }
+
+        .nav__left {
+            width: 2em;
+        }
+
+        .nav__left img {
+            width: 100%;
+        }
+
+        #hero {
+            background: url("https://media.istockphoto.com/id/1364737819/nl/foto/baker-in-the-grocery-store-holding-donuts-and-smiling-to-camera.jpg?s=1024x1024&w=is&k=20&c=42VRyhYiqm220jHqi-qeuh3F7mFPRcc-2F0Sw2Dl3zk=");
+            height: 100vh;
+            background-size: cover;
+        }
+
+        #hero h1 {
+            text-align: center;
+            
+        }
+    </style>
+    <body>
+        <header>
+            <nav class="navigation">
+                <div class="nav__left">
+                    <img src="/uploads/2023/02/donut.png">
+                </div>
+                <div class="nav__right">
+                    <a href="#"> Главный экран </a>
+                    <a href="#"> О нас </a>
+                    <a href="#"> Наша продукция </a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section id="hero">
+                <h1> Мир пончиков </h1>
+                <button> Заказать пончики</button>
+            </section>
+        </main>
+    </body>
+</html>
